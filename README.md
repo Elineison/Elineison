@@ -1,29 +1,134 @@
-# Elineison Inacio
+# Elineison Inácio
 
-Profissional de tecnologia aplicada a vídeo e backend Python/FastAPI para operações de vídeo, streaming em tempo real, integrações e video analytics.
+Backend Developer especializado em Python, FastAPI e integração entre software, visão computacional e dispositivos físicos.
 
-Neste portfólio, demonstro um VMS que significa Sistema de Gerenciamento de Vídeo: a camada que centraliza câmeras, DVRs/NVRs, streams ao vivo, gravações, eventos, alertas e integrações. É essa base que conecta o vídeo em tempo real aos módulos de detecção, APIs operacionais e health checks.
+Atuo no desenvolvimento de sistemas corporativos para monitoramento inteligente, processamento de vídeo em tempo real e automação de operações, criando soluções que conectam APIs, serviços distribuídos, dispositivos de segurança eletrônica e algoritmos de visão computacional.
 
-Atuo em ambientes reais com câmeras, DVRs/NVRs, controle de acesso, servidores de vídeo, suporte técnico e fluxos operacionais. Meu foco é construir sistemas de análise que conectam visualização ao vivo, módulos de detecção, alertas e health checks, com aplicação em portarias remotas, ambientes prediais, perímetros, elevadores, calçadas e outros cenários com vídeo em tempo real.
+Minha experiência envolve desde a arquitetura de APIs até a integração com DVRs, câmeras IP, sistemas de controle de acesso e plataformas de monitoramento, utilizando tecnologias como OpenCV, YOLOv8, WebSockets e PostgreSQL.
 
-Trabalho com Hikvision e Intelbras. Nos projetos públicos, essa experiência aparece em versões sanitizadas dos sistemas: sem dados de clientes, IPs privados, credenciais, gravações, SDKs proprietários ou endpoints reais.
+Grande parte dos projetos desenvolvidos profissionalmente é proprietária. Os repositórios públicos representam versões simplificadas da arquitetura utilizada em produção, preservando conceitos, padrões de projeto e fluxos de integração sem expor informações confidenciais.
 
-## Sistemas Representados
+---
 
-- Streaming de vídeo em tempo real para câmeras gerenciadas por VMS.
-- Módulos de detecção para elevadores, acesso carona e calçadas.
-- APIs FastAPI para cadastro, runtime, eventos, alertas e saúde dos serviços.
-- Integração entre servidores de vídeo, workers de analytics e camada operacional.
-- Observabilidade com health checks, métricas e diagnóstico de silêncio de alerta.
+## Áreas de atuação
 
-## Projetos
+- Desenvolvimento Back-End em Python
+- APIs REST com FastAPI e Flask
+- Sistemas de monitoramento (VMS)
+- Processamento de vídeo em tempo real
+- Visão Computacional com OpenCV e YOLOv8
+- Integração com Hikvision, Intelbras e Dahua
+- Streaming utilizando WebRTC e WebSockets
+- PostgreSQL e modelagem de dados
+- Docker e Linux
+- Arquitetura de sistemas distribuídos
+- Automação operacional
+- Observabilidade e monitoramento de serviços
 
-- [Site do Portfólio](https://elineison.github.io/)
-- [Análise de Permanência em Elevadores](https://github.com/Elineison/elevator-dwell-analytics)
-- [Monitoramento de Acesso Carona](https://github.com/Elineison/carona-access-monitoring)
-- [Monitoramento de Calçadas](https://github.com/Elineison/sidewalk-safety-monitoring)
-- [Painel de Saúde Operacional VMS](https://github.com/Elineison/vms-ops-health-dashboard)
+---
 
-## Competências
+## Projetos representados
 
-Python, FastAPI, APIs REST, WebSocket, streaming em tempo real, OpenCV, fluxos YOLO, VMS (Sistema de Gerenciamento de Vídeo), Hikvision, Intelbras, Linux, systemd, SQLite, health checks, métricas, alertas e troubleshooting operacional.
+### Plataforma VMS
+
+Arquitetura para gerenciamento de câmeras IP, DVRs, streams, eventos, alertas e integração entre serviços de vídeo.
+
+---
+
+### Elevator Dwell Analytics
+
+Sistema de análise inteligente para detecção de permanência em elevadores utilizando visão computacional.
+
+**Tecnologias**
+
+Python • FastAPI • OpenCV • YOLOv8
+
+https://github.com/Elineison/elevator-dwell-analytics
+
+---
+
+### Carona Access Monitoring
+
+Sistema para identificação de acessos simultâneos não autorizados em clausuras de segurança.
+
+**Tecnologias**
+
+Python • FastAPI • PostgreSQL
+
+https://github.com/Elineison/carona-access-monitoring
+
+---
+
+### Sidewalk Safety Monitoring
+
+Sistema de monitoramento inteligente para análise de áreas externas utilizando processamento de vídeo.
+
+**Tecnologias**
+
+Python • OpenCV • YOLO
+
+https://github.com/Elineison/sidewalk-safety-monitoring
+
+---
+
+### VMS Operations Health Dashboard
+
+Painel para monitoramento operacional de serviços de vídeo, analytics e infraestrutura.
+
+**Tecnologias**
+
+FastAPI • Health Checks • Observabilidade
+
+https://github.com/Elineison/vms-ops-health-dashboard
+
+---
+
+## Stack
+
+### Backend
+
+- Python
+- FastAPI
+- Flask
+- REST APIs
+- WebSockets
+
+### Computer Vision
+
+- OpenCV
+- YOLOv8
+- Video Analytics
+
+### Databases
+
+- PostgreSQL
+- SQLite
+
+### Infrastructure
+
+- Linux
+- Docker
+- systemd
+
+### Integrations
+
+- Hikvision
+- Dahua
+- Intelbras
+- RTSP
+- WebRTC
+
+---
+
+## Atualmente
+
+Tenho atuado no desenvolvimento de soluções corporativas para monitoramento inteligente, incluindo:
+
+- Plataformas VMS para gerenciamento de dispositivos de vídeo;
+- Sistemas de detecção de permanência em elevadores;
+- Monitoramento inteligente de calçadas;
+- Auditoria de acessos ("Acesso Carona");
+- APIs para integração entre analytics, monitoramento e operação;
+- Ferramentas de observabilidade e diagnóstico de serviços.
+
+> Os projetos públicos são implementações demonstrativas inspiradas em arquiteturas utilizadas em ambiente corporativo. Dados de clientes, credenciais, endereços IP, SDKs proprietários e demais informações confidenciais não são disponibilizados.
