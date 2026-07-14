@@ -1,4 +1,4 @@
-# Elineison Inácio
+# Elineison Inacio
 
 Backend Developer especializado em Python, FastAPI e integração entre software, visão computacional e dispositivos físicos.
 
