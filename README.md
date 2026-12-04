@@ -24,9 +24,11 @@ Meu foco é transformar necessidades de segurança eletrônica e operação em s
 | [Sidewalk Safety Monitoring](https://github.com/Elineison/sidewalk-safety-monitoring) | Análise de áreas externas com ROI, rastreamento de pessoas e runtime de câmera. | Python, OpenCV, YOLO |
 | [VMS Operations Health Dashboard](https://github.com/Elineison/vms-ops-health-dashboard) | Diagnóstico operacional de serviços de vídeo, analytics, alertas e métricas. | FastAPI, health checks, observabilidade |
 
-## Contexto dos repositórios públicos
+## Limite entre demonstração pública e produção privada
 
-Grande parte do trabalho profissional nessa área envolve ambientes privados e dados sensíveis. Os repositórios públicos são implementações demonstrativas: preservam decisões de arquitetura, padrões de integração e fluxos de operação, sem expor credenciais, dados de clientes, endereços de rede, SDKs proprietários ou evidências.
+Os repositórios públicos deste perfil são demos independentes, criadas para demonstrar decisões de arquitetura, padrões de integração e fluxos de operação. Eles não contêm código-fonte, configurações, infraestrutura, dados, SDKs, credenciais ou evidências provenientes dos sistemas em produção da empresa.
+
+Os sistemas de produção permanecem privados e exclusivos do ambiente corporativo. Qualquer mídia real usada no portfólio será previamente autorizada pela empresa responsável, selecionada e anonimizada para proteger pessoas, locais, telas e demais informações confidenciais.
 
 ## Contato
 
