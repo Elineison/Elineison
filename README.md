@@ -22,8 +22,7 @@ Meu foco é transformar necessidades de segurança eletrônica e operação em s
 - **Observabilidade:** painéis operacionais e executivos, métricas e resultados com Grafana, Prometheus e PostgreSQL, em uma camada independente dos runtimes analíticos.
 - **Arquitetura VMS:** catálogo e coordenação central com serviços de streaming e analytics independentes, visando isolamento de falhas e suporte operacional.
 
-## Demonstrações públicas
-
+## Demonstrações
 | Projeto | O que demonstra | Tecnologias |
 | --- | --- | --- |
 | [Elevator Dwell Analytics](https://github.com/Elineison/elevator-dwell-analytics) | Detecção de permanência em elevadores com eventos e saúde da câmera. | Python, FastAPI, OpenCV, YOLO |
