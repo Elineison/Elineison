@@ -22,8 +22,7 @@ Principais frentes de atuação:
 
 
 
-Formação contínua: graduado em Análise e Desenvolvimento de Sistemas (UNIASSELVI, conclusão em 2026) e pós-graduando Lato Sensu em Arquitetura de Software, Ciência de Dados e Cybersecurity pela PUCPR (início em 2027).
-
+Formação contínua: graduado em Análise e Desenvolvimento de Sistemas (UNIASSELVI, conclusão em 2026) e pós-graduando Lato Sensu em Arquitetura de Software, Ciência de Dados e Cybersecurity pela PUCPR 
 
 
 Parte dos sistemas corporativos em que atuo é privada; meu GitHub (github.com/Elineison) e portfólio (elineison.github.io) reúnem projetos autorais, provas de conceito e versões desacopladas de arquitetura sem expor dados confidenciais.
