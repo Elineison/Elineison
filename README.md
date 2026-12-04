@@ -18,7 +18,7 @@ Meu foco é transformar necessidades de segurança eletrônica e operação em s
 
 | Projeto | O que demonstra | Tecnologias |
 | --- | --- | --- |
-| [VMS Video Gateway Demo](https://github.com/Elineison/vms-video-gateway-demo) | Gateway independente com catálogo, live view e playback em mídia sintética. | Python, FastAPI, WebSockets |
+| [VMS Video Gateway Demo](https://elineison.github.io/demos/vms-video-gateway-demo/) | Gateway independente com catálogo, live view e playback em mídia sintética. | Python, FastAPI, WebSockets |
 | [Elevator Dwell Analytics](https://github.com/Elineison/elevator-dwell-analytics) | Detecção de permanência em elevadores com eventos e saúde da câmera. | Python, FastAPI, OpenCV, YOLO |
 | [Carona Access Monitoring](https://github.com/Elineison/carona-access-monitoring) | Análise de acessos simultâneos não autorizados em clausuras de segurança. | Python, FastAPI, PostgreSQL |
 | [Sidewalk Safety Monitoring](https://github.com/Elineison/sidewalk-safety-monitoring) | Análise de áreas externas com ROI, rastreamento de pessoas e runtime de câmera. | Python, OpenCV, YOLO |
