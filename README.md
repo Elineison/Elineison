@@ -10,7 +10,7 @@ Desenvolvo sistemas que ajudam operadores a abrir uma câmera ao vivo, localizar
 
 | Projeto | O que você pode explorar |
 | --- | --- |
-| [AVM · Análise de vídeo para monitoramento](https://github.com/Elineison/portfolio-vms-analytics-demo) | MVP autoral com preview via WebSocket, desenho de regiões de interesse e regras de intrusão por horário ou permanência de pessoas. O repositório inclui testes das regras e execução com Docker. |
+| [AVM · Análise de vídeo para monitoramento](https://github.com/Elineison/portfolio-vms-analytics-demo) | MVP autoral com preview via WebSocket, regiões de interesse e regras de intrusão por horário ou permanência de pessoas. [Ver a regra de permanência na interface](https://elineison.github.io/#avm). |
 | [Permanência em elevadores](https://github.com/Elineison/elevator-dwell-analytics) | Como o tempo de permanência em uma área da cabine se transforma em um evento de monitoramento. |
 | [Monitoramento de calçadas](https://github.com/Elineison/sidewalk-safety-monitoring) | Detecção de pessoas em regiões delimitadas da imagem e acompanhamento da saúde da câmera. |
 | [Saúde operacional do VMS](https://github.com/Elineison/vms-ops-health-dashboard) | Exemplo de API e painel para acompanhar serviços de vídeo, analíticos e alertas. |
