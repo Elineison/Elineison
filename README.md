@@ -1,134 +1,36 @@
 # Elineison Inacio
 
-Backend Developer especializado em Python, FastAPI e integração entre software, visão computacional e dispositivos físicos.
+## Backend Engineer | VMS · Video Analytics · Integrações de Sistemas
 
-Atuo no desenvolvimento de sistemas corporativos para monitoramento inteligente, processamento de vídeo em tempo real e automação de operações, criando soluções que conectam APIs, serviços distribuídos, dispositivos de segurança eletrônica e algoritmos de visão computacional.
+Desenvolvo soluções backend em Python para operações que combinam vídeo, dispositivos físicos e software: câmeras IP, DVRs/NVRs, eventos, streaming, análise por vídeo e monitoramento operacional.
 
-Minha experiência envolve desde a arquitetura de APIs até a integração com DVRs, câmeras IP, sistemas de controle de acesso e plataformas de monitoramento, utilizando tecnologias como OpenCV, YOLOv8, WebSockets e PostgreSQL.
+Meu foco é transformar necessidades de segurança eletrônica e operação em serviços confiáveis: APIs bem definidas, integrações de fabricantes, processamento de eventos, workers assíncronos e visibilidade da saúde do ambiente.
 
-Grande parte dos projetos desenvolvidos profissionalmente é proprietária. Os repositórios públicos representam versões simplificadas da arquitetura utilizada em produção, preservando conceitos, padrões de projeto e fluxos de integração sem expor informações confidenciais.
+## Especialidades
 
----
+- **Backend e APIs:** Python, FastAPI, Flask, REST e WebSockets
+- **VMS e streaming:** integração de câmeras/DVRs, vídeo ao vivo, playback e fluxos de eventos
+- **Video analytics:** OpenCV, YOLO, detecção, rastreamento, zonas de interesse e regras operacionais
+- **Integrações:** Hikvision, Intelbras, Dahua, controle de acesso e sistemas corporativos
+- **Plataforma:** PostgreSQL, SQLite, Docker, Linux, systemd e observabilidade
 
-## Áreas de atuação
+## Projetos em destaque
 
-- Desenvolvimento Back-End em Python
-- APIs REST com FastAPI e Flask
-- Sistemas de monitoramento (VMS)
-- Processamento de vídeo em tempo real
-- Visão Computacional com OpenCV e YOLOv8
-- Integração com Hikvision, Intelbras e Dahua
-- Streaming utilizando WebRTC e WebSockets
-- PostgreSQL e modelagem de dados
-- Docker e Linux
-- Arquitetura de sistemas distribuídos
-- Automação operacional
-- Observabilidade e monitoramento de serviços
+| Projeto | O que demonstra | Tecnologias |
+| --- | --- | --- |
+| [VMS Video Gateway Demo](https://github.com/Elineison/vms-video-gateway-demo) | Gateway independente com catálogo, live view e playback em mídia sintética. | Python, FastAPI, WebSockets |
+| [Elevator Dwell Analytics](https://github.com/Elineison/elevator-dwell-analytics) | Detecção de permanência em elevadores com eventos e saúde da câmera. | Python, FastAPI, OpenCV, YOLO |
+| [Carona Access Monitoring](https://github.com/Elineison/carona-access-monitoring) | Análise de acessos simultâneos não autorizados em clausuras de segurança. | Python, FastAPI, PostgreSQL |
+| [Sidewalk Safety Monitoring](https://github.com/Elineison/sidewalk-safety-monitoring) | Análise de áreas externas com ROI, rastreamento de pessoas e runtime de câmera. | Python, OpenCV, YOLO |
+| [VMS Operations Health Dashboard](https://github.com/Elineison/vms-ops-health-dashboard) | Diagnóstico operacional de serviços de vídeo, analytics, alertas e métricas. | FastAPI, health checks, observabilidade |
 
----
+## Contexto dos repositórios públicos
 
-## Projetos representados
+Grande parte do trabalho profissional nessa área envolve ambientes privados e dados sensíveis. Os repositórios públicos são implementações demonstrativas: preservam decisões de arquitetura, padrões de integração e fluxos de operação, sem expor credenciais, dados de clientes, endereços de rede, SDKs proprietários ou evidências.
 
-### Plataforma VMS
+## Contato
 
-Arquitetura para gerenciamento de câmeras IP, DVRs, streams, eventos, alertas e integração entre serviços de vídeo.
+Estou aberto a oportunidades em engenharia backend, sistemas VMS, integrações de vídeo, computer vision e video analytics.
 
----
-
-### Elevator Dwell Analytics
-
-Sistema de análise inteligente para detecção de permanência em elevadores utilizando visão computacional.
-
-**Tecnologias**
-
-Python • FastAPI • OpenCV • YOLOv8
-
-https://github.com/Elineison/elevator-dwell-analytics
-
----
-
-### Carona Access Monitoring
-
-Sistema para identificação de acessos simultâneos não autorizados em clausuras de segurança.
-
-**Tecnologias**
-
-Python • FastAPI • PostgreSQL
-
-https://github.com/Elineison/carona-access-monitoring
-
----
-
-### Sidewalk Safety Monitoring
-
-Sistema de monitoramento inteligente para análise de áreas externas utilizando processamento de vídeo.
-
-**Tecnologias**
-
-Python • OpenCV • YOLO
-
-https://github.com/Elineison/sidewalk-safety-monitoring
-
----
-
-### VMS Operations Health Dashboard
-
-Painel para monitoramento operacional de serviços de vídeo, analytics e infraestrutura.
-
-**Tecnologias**
-
-FastAPI • Health Checks • Observabilidade
-
-https://github.com/Elineison/vms-ops-health-dashboard
-
----
-
-## Stack
-
-### Backend
-
-- Python
-- FastAPI
-- Flask
-- REST APIs
-- WebSockets
-
-### Computer Vision
-
-- OpenCV
-- YOLOv8
-- Video Analytics
-
-### Databases
-
-- PostgreSQL
-- SQLite
-
-### Infrastructure
-
-- Linux
-- Docker
-- systemd
-
-### Integrations
-
-- Hikvision
-- Dahua
-- Intelbras
-- RTSP
-- WebRTC
-
----
-
-## Atualmente
-
-Tenho atuado no desenvolvimento de soluções corporativas para monitoramento inteligente, incluindo:
-
-- Plataformas VMS para gerenciamento de dispositivos de vídeo;
-- Sistemas de detecção de permanência em elevadores;
-- Monitoramento inteligente de calçadas;
-- Auditoria de acessos ("Acesso Carona");
-- APIs para integração entre analytics, monitoramento e operação;
-- Ferramentas de observabilidade e diagnóstico de serviços.
-
-> Os projetos públicos são implementações demonstrativas inspiradas em arquiteturas utilizadas em ambiente corporativo. Dados de clientes, credenciais, endereços IP, SDKs proprietários e demais informações confidenciais não são disponibilizados.
+- [LinkedIn](https://www.linkedin.com/in/elineison-inacio-de-sousa/)
+- [Portfólio](https://elineison.github.io/)
