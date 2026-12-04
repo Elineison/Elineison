@@ -20,13 +20,12 @@ Meu foco é transformar necessidades de segurança eletrônica e operação em s
 - **Acesso Carona:** análise iniciada por abertura autorizada, contagem de cruzamentos e validação de entrada adicional; integração por HTTP e RabbitMQ Stream, deduplicação e entrega por fila persistente.
 - **Analytics de elevadores:** análise de permanência com visão computacional, integração com dispositivos e monitoramento da saúde dos serviços.
 - **Observabilidade:** painéis operacionais e executivos, métricas e resultados com Grafana, Prometheus e PostgreSQL, em uma camada independente dos runtimes analíticos.
-- **Arquitetura VMS:** catálogo e coordenação central com serviços de streaming e analytics independentes, visando isolamento de falhas e suporte operacional.
+- **Arquitetura VMS:** catálogo de vídeo, serviços de streaming e analytics independentes e observabilidade centralizada.
 
 ## Demonstrações
 | Projeto | O que demonstra | Tecnologias |
 | --- | --- | --- |
 | [Elevator Dwell Analytics](https://github.com/Elineison/elevator-dwell-analytics) | Detecção de permanência em elevadores com eventos e saúde da câmera. | Python, FastAPI, OpenCV, YOLO |
-| [Carona Access Monitoring](https://github.com/Elineison/carona-access-monitoring) | Análise de acessos simultâneos não autorizados em clausuras de segurança. | Python, FastAPI, PostgreSQL |
 | [Sidewalk Safety Monitoring](https://github.com/Elineison/sidewalk-safety-monitoring) | Análise de áreas externas com ROI, rastreamento de pessoas e runtime de câmera. | Python, OpenCV, YOLO |
 | [VMS Operations Health Dashboard](https://github.com/Elineison/vms-ops-health-dashboard) | Diagnóstico operacional de serviços de vídeo, analytics, alertas e métricas. | FastAPI, health checks, observabilidade |
 
