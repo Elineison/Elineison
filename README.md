@@ -31,12 +31,6 @@ Meu foco é transformar necessidades de segurança eletrônica e operação em s
 | [Sidewalk Safety Monitoring](https://github.com/Elineison/sidewalk-safety-monitoring) | Análise de áreas externas com ROI, rastreamento de pessoas e runtime de câmera. | Python, OpenCV, YOLO |
 | [VMS Operations Health Dashboard](https://github.com/Elineison/vms-ops-health-dashboard) | Diagnóstico operacional de serviços de vídeo, analytics, alertas e métricas. | FastAPI, health checks, observabilidade |
 
-## Limite entre demonstração pública e produção privada
-
-Os repositórios públicos deste perfil são demos independentes, criadas para demonstrar decisões de arquitetura, padrões de integração e fluxos de operação. Eles não contêm código-fonte, configurações, infraestrutura, dados, SDKs, credenciais ou evidências provenientes dos sistemas em produção da empresa.
-
-Os sistemas de produção permanecem privados e exclusivos do ambiente corporativo. Qualquer mídia real usada no portfólio será previamente autorizada pela empresa responsável, selecionada e anonimizada para proteger pessoas, locais, telas e demais informações confidenciais.
-
 ## Contato
 
 Estou aberto a oportunidades em desenvolvimento backend, APIs, integração de sistemas e processamento de eventos em diferentes setores.
