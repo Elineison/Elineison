@@ -1,37 +1,24 @@
 # Elineison Inacio
 
-## Desenvolvedor Backend | Python · APIs · Integrações · Sistemas Distribuídos
+**Desenvolvedor back-end Python · FastAPI · Visão computacional · Streaming de vídeo**
 
-Desenvolvo APIs, integrações e serviços backend em Python, com foco em processamento de eventos, sistemas distribuídos e observabilidade. Minha experiência inclui a construção de um ecossistema VMS que integra câmeras e gravadores, streaming, reprodução de gravações e analytics — experiência aplicável a desafios de software em diferentes setores.
+Desenvolvo sistemas que ajudam operadores a abrir uma câmera ao vivo, localizar uma gravação e entender o que gerou um alerta. Na Locktec Tecnologia, trabalho com APIs, integração de gravadores e processamento de eventos em produção. Minha experiência anterior instalando e mantendo CFTV e controle de acesso orienta decisões como compartilhar uma captura entre espectadores ou recuperar uma conexão após a queda de um DVR.
 
-Meu foco é transformar necessidades de segurança eletrônica e operação em serviços confiáveis: APIs bem definidas, integrações de fabricantes, processamento de eventos, workers assíncronos e visibilidade da saúde do ambiente.
+**[Portfólio de projetos](https://elineison.github.io/#projects) · [LinkedIn](https://www.linkedin.com/in/elineison-inacio-de-sousa/)**
 
-## Especialidades
+## Projetos com código público
 
-- **Backend e APIs:** Python, FastAPI, Flask, REST e WebSockets
-- **VMS e streaming:** integração de câmeras/DVRs, vídeo ao vivo, playback e fluxos de eventos
-- **Video analytics:** OpenCV, YOLO, detecção, rastreamento, zonas de interesse e regras operacionais
-- **Integrações:** Hikvision, Intelbras, Dahua, controle de acesso e sistemas corporativos
-- **Plataforma:** PostgreSQL, SQLite, Docker, Linux, systemd e observabilidade
+| Projeto | O que você pode explorar |
+| --- | --- |
+| [AVM · Análise de vídeo para monitoramento](https://github.com/Elineison/portfolio-vms-analytics-demo) | MVP autoral com preview via WebSocket, desenho de regiões de interesse e regras de intrusão por horário ou permanência de pessoas. O repositório inclui testes das regras e execução com Docker. |
+| [Permanência em elevadores](https://github.com/Elineison/elevator-dwell-analytics) | Como o tempo de permanência em uma área da cabine se transforma em um evento de monitoramento. |
+| [Monitoramento de calçadas](https://github.com/Elineison/sidewalk-safety-monitoring) | Detecção de pessoas em regiões delimitadas da imagem e acompanhamento da saúde da câmera. |
+| [Saúde operacional do VMS](https://github.com/Elineison/vms-ops-health-dashboard) | Exemplo de API e painel para acompanhar serviços de vídeo, analíticos e alertas. |
 
-## Trabalho em sistemas reais
+## Sistemas que desenvolvo em produção
 
-- **Gateway de vídeo:** integração com SDKs Hikvision e Intelbras, workers isolados por fabricante, catálogo, live view, busca e playback por período, exportação e entrega via WebSocket.
-- **Acesso Carona:** análise iniciada por abertura autorizada, contagem de cruzamentos e validação de entrada adicional; integração por HTTP e RabbitMQ Stream, deduplicação e entrega por fila persistente.
-- **Analytics de elevadores:** análise de permanência com visão computacional, integração com dispositivos e monitoramento da saúde dos serviços.
-- **Observabilidade:** painéis operacionais e executivos, métricas e resultados com Grafana, Prometheus e PostgreSQL, em uma camada independente dos runtimes analíticos.
-- **Arquitetura VMS:** catálogo de vídeo, serviços de streaming e analytics independentes e observabilidade centralizada.
+- **Gateway de streaming e playback.** Integrei gravadores Hikvision e Intelbras pelos SDKs dos fabricantes. Operadores podem assistir ao vivo, buscar gravações por período e exportar trechos. Espectadores do mesmo canal e perfil compartilham a captura. Os perfis principal e secundário funcionam de forma independente.
+- **Acesso Carona.** Uma abertura autorizada inicia a análise da câmera. O sistema conta cruzamentos e verifica se houve uma entrada adicional antes de gerar uma ocorrência. A integração usa HTTP, RabbitMQ Stream e uma fila persistente para entrega de eventos.
+- **Observabilidade de vídeo e analíticos.** Uso Prometheus, Grafana e Zabbix para acompanhar a saúde dos serviços, o consumo de recursos dos workers e a entrega de eventos em Linux.
 
-## Demonstrações
-| Projeto | O que demonstra | Tecnologias |
-| --- | --- | --- |
-| [Elevator Dwell Analytics](https://github.com/Elineison/elevator-dwell-analytics) | Detecção de permanência em elevadores com eventos e saúde da câmera. | Python, FastAPI, OpenCV, YOLO |
-| [Sidewalk Safety Monitoring](https://github.com/Elineison/sidewalk-safety-monitoring) | Análise de áreas externas com ROI, rastreamento de pessoas e runtime de câmera. | Python, OpenCV, YOLO |
-| [VMS Operations Health Dashboard](https://github.com/Elineison/vms-ops-health-dashboard) | Diagnóstico operacional de serviços de vídeo, analytics, alertas e métricas. | FastAPI, health checks, observabilidade |
-
-## Contato
-
-Estou aberto a oportunidades em desenvolvimento backend, APIs, integração de sistemas e processamento de eventos em diferentes setores.
-
-- [LinkedIn](https://www.linkedin.com/in/elineison-inacio-de-sousa/)
-- [Portfólio](https://elineison.github.io/)
+Busco oportunidades em desenvolvimento back-end Python, integração de sistemas e visão computacional.
