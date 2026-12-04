@@ -1,47 +1,64 @@
 # Elineison Inacio
 
-**Desenvolvedor back-end Python · FastAPI · Visão computacional · Streaming de vídeo**
+**Backend Developer | Python | Software Engineering | Distributed Systems**
 
-Sou desenvolvedor back-end especializado em Python, FastAPI e na integração entre sistemas distribuídos, visão computacional e dispositivos físicos de vídeo e segurança eletrônica.
+Desenvolvo APIs, integrações e serviços distribuídos para sistemas corporativos em produção, com foco em confiabilidade, processamento de eventos e observabilidade. Minha experiência em streaming de vídeo e visão computacional é aplicada à resolução de problemas reais de engenharia de software.
 
+Trago mais de 14 anos de trajetória em tecnologia, incluindo infraestrutura de vídeo, controle de acesso, suporte e operação, antes da transição para desenvolvimento de software.
 
+[Portfólio e estudos de caso](https://elineison.github.io/) · [LinkedIn](https://www.linkedin.com/in/elineison-inacio-de-sousa/)
 
-Com mais de 14 anos de vivência prévia em campo com infraestrutura de CFTV e controle de acesso antes da transição para desenvolvimento de software, uno o entendimento prático da operação ao desenho de serviços escaláveis, observáveis e resilientes em produção.
+## Competências técnicas
 
+| Área | Tecnologias e práticas |
+|---|---|
+| Backend e APIs | Python, FastAPI, Flask, REST, WebSockets |
+| Sistemas distribuídos | RabbitMQ Stream, workers independentes, deduplicação, filas persistentes |
+| Dados | PostgreSQL, MySQL, SQLite |
+| Vídeo e visão computacional | OpenCV, YOLO, streaming, playback, SDKs nativos, WebRTC |
+| Infraestrutura e qualidade | Linux, systemd, Docker, testes automatizados |
+| Observabilidade | Prometheus, Grafana, Zabbix, health checks e métricas operacionais |
 
+## Sistemas profissionais em produção
 
-Principais frentes de atuação:
+**Gateway VMS — Streaming e Playback**
 
-• Streaming & SDKs de Vídeo: gateways de live view e playback com FastAPI, WebSockets, WebRTC (aiortc) e integração direta com SDKs nativos Hikvision e Intelbras (sem dependência de RTSP).
+Integração com SDKs nativos, workers por fabricante, compartilhamento de captura por canal e perfil, busca e exportação de gravações e gerenciamento do ciclo de vida das sessões.
 
-• Visão Computacional & Sistemas Distribuídos: processamento de vídeo em tempo real com OpenCV e YOLO (Ultralytics), controle de acesso inteligente, deduplicação de eventos, geração de evidências e mensageria com RabbitMQ Stream.
+**Permanência em Elevadores**
 
-• Observabilidade & Dados: coleta leve de métricas e resultados operacionais com Prometheus, Grafana e PostgreSQL/SQLite, garantindo visibilidade de saúde dos serviços, latência de inferência, GPU e entrega de eventos.
+Análise de vídeo com regiões de interesse, rastreamento de pessoas, regras temporais, geração de eventos e monitoramento da saúde das câmeras.
 
-• Engenharia & Qualidade: arquitetura de serviços independentes em Linux/systemd e Docker, testes automatizados de regressão, contratos de API e práticas de segurança.
+**Acesso Carona**
 
+Análise acionada por abertura autorizada, contagem de cruzamentos e validação de acesso adicional. Processamento distribuído com HTTP, RabbitMQ Stream, deduplicação e fila persistente.
 
+**Monitoramento de Calçadas**
 
-Formação contínua: graduado em Análise e Desenvolvimento de Sistemas (UNIASSELVI, conclusão em 2026) e pós-graduando Lato Sensu em Arquitetura de Software, Ciência de Dados e Cybersecurity pela PUCPR 
+Detecção e rastreamento de pessoas em áreas delimitadas, regras de permanência e geração de evidências.
 
+**Saúde Operacional VMS**
 
-Parte dos sistemas corporativos em que atuo é privada; meu GitHub (github.com/Elineison) e portfólio (elineison.github.io) reúnem projetos autorais, provas de conceito e versões desacopladas de arquitetura sem expor dados confidenciais.
+Observabilidade independente dos serviços de vídeo e analytics, com métricas de desempenho, saúde dos workers e entrega de eventos.
 
-**[Portfólio de projetos](https://elineison.github.io/#projects) · [LinkedIn](https://www.linkedin.com/in/elineison-inacio-de-sousa/)**
+## Projetos públicos selecionados
 
-## Projetos com código público
+| Projeto | Demonstração técnica |
+|---|---|
+| [AVM — Análise de vídeo para monitoramento](https://github.com/Elineison/portfolio-vms-analytics-demo) | MVP autoral com preview via WebSocket, regiões de interesse e regras analíticas. |
+| [Elevator Dwell Analytics](https://github.com/Elineison/elevator-dwell-analytics) | Regras temporais aplicadas à detecção de permanência em elevadores. |
+| [Sidewalk Safety Monitoring](https://github.com/Elineison/sidewalk-safety-monitoring) | Análise de pessoas em regiões delimitadas e saúde da câmera. |
+| [VMS Operations Health Dashboard](https://github.com/Elineison/vms-ops-health-dashboard) | API e painel de saúde operacional dos serviços. |
 
-| Projeto | O que você pode explorar |
-| --- | --- |
-| [AVM · Análise de vídeo para monitoramento](https://github.com/Elineison/portfolio-vms-analytics-demo) | MVP autoral com preview via WebSocket, regiões de interesse e regras de intrusão por horário ou permanência de pessoas. [Ver a regra de permanência na interface](https://elineison.github.io/#avm). |
-| [Permanência em elevadores](https://github.com/Elineison/elevator-dwell-analytics) | Como o tempo de permanência em uma área da cabine se transforma em um evento de monitoramento. |
-| [Monitoramento de calçadas](https://github.com/Elineison/sidewalk-safety-monitoring) | Detecção de pessoas em regiões delimitadas da imagem e acompanhamento da saúde da câmera. |
-| [Saúde operacional do VMS](https://github.com/Elineison/vms-ops-health-dashboard) | Exemplo de API e painel para acompanhar serviços de vídeo, analíticos e alertas. |
+Os projetos públicos são implementações autorais, provas de conceito ou demonstrações de arquitetura, sem exposição de código corporativo, dados de clientes ou informações confidenciais.
 
-## Sistemas que desenvolvo em produção
+## Formação
 
-- **Gateway de streaming e playback.** Integrei gravadores Hikvision e Intelbras pelos SDKs dos fabricantes. Operadores podem assistir ao vivo, buscar gravações por período e exportar trechos. Espectadores do mesmo canal e perfil compartilham a captura. Os perfis principal e secundário funcionam de forma independente.
-- **Acesso Carona.** Uma abertura autorizada inicia a análise da câmera. O sistema conta cruzamentos e verifica se houve uma entrada adicional antes de gerar uma ocorrência. A integração usa HTTP, RabbitMQ Stream e uma fila persistente para entrega de eventos.
-- **Observabilidade de vídeo e analíticos.** Uso Prometheus, Grafana e Zabbix para acompanhar a saúde dos serviços, o consumo de recursos dos workers e a entrega de eventos em Linux.
+- Análise e Desenvolvimento de Sistemas — UNIASSELVI (2026).
+- Pós-graduação lato sensu em Arquitetura de Software, Ciência de Dados e Cybersecurity — PUCPR (em andamento).
 
-Busco oportunidades em desenvolvimento back-end Python, integração de sistemas e visão computacional.
+## Oportunidades
+
+Interesse em desenvolvimento backend, engenharia de software, integração de sistemas e processamento distribuído, em diferentes setores.
+
+[LinkedIn](https://www.linkedin.com/in/elineison-inacio-de-sousa/) · [Portfólio](https://elineison.github.io/)
