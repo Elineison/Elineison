@@ -1,6 +1,6 @@
 # Elineison Inacio
 
-**Desenvolvedor de sistemas · Back-end com Python e TypeScript**
+**Backend Developer | Python · TypeScript | Software Engineering | Distributed Systems**
 
 Desenvolvo APIs, modelo dados e integro serviços. Gosto de problemas em que uma decisão de software faz diferença para quem usa o sistema: recuperar uma gravação por horário, controlar quem pode acessar um recurso ou entregar um evento mesmo depois de uma falha de conexão.
 
@@ -26,6 +26,19 @@ Desenvolvo APIs, modelo dados e integro serviços. Gosto de problemas em que uma
 
 Outros projetos: [monitoramento de calçadas](https://github.com/Elineison/sidewalk-safety-monitoring) e [observabilidade de serviços](https://github.com/Elineison/vms-ops-health-dashboard).
 
+## Competências técnicas
+
+| Área | Tecnologias e práticas |
+|---|---|
+| Backend e APIs | Python, FastAPI, Flask, Node.js, TypeScript, REST, WebSockets |
+| Sistemas distribuídos | RabbitMQ Stream, workers independentes, deduplicação, filas persistentes |
+| Dados | PostgreSQL, MySQL, SQLite |
+| Vídeo e visão computacional | OpenCV, YOLO, streaming, playback, SDKs nativos, WebRTC |
+| Infraestrutura e qualidade | Linux, systemd, Docker, testes automatizados |
+| Observabilidade | Prometheus, Grafana, Zabbix, health checks e métricas operacionais |
+
 ## Formação e trajetória
 
-Sou formado em Análise e Desenvolvimento de Sistemas pela UNIASSELVI. Minha trajetória reúne experiência de campo, desenvolvimento em equipe e sustentação de software em produção. Busco oportunidades em desenvolvimento de sistemas e engenharia de back-end.
+Sou formado em Análise e Desenvolvimento de Sistemas pela UNIASSELVI. Tenho mais de 14 anos de trajetória em tecnologia. Minha experiência reúne trabalho de campo, desenvolvimento em equipe e sustentação de software em produção. Busco oportunidades em desenvolvimento de sistemas e engenharia de back-end.
+
+**Formação complementar:** Arquitetura de Software, Ciência de Dados e Cybersecurity (PUCPR, início previsto em 2027).
