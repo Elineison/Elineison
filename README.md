@@ -1,5 +1,31 @@
 # Elineison Inacio
 
+## English — engineering portfolio
+
+I am a software developer in Fortaleza, Brazil, focused on backend engineering, applied AI and real-time video systems. My software development experience builds on a long career in electronic security and video surveillance.
+
+**Core strengths:** Python and FastAPI, TypeScript and Node.js, REST APIs, WebSockets and WebRTC, computer vision, event-driven processing, databases and operational reliability.
+
+**Open to opportunities:** Python backend development, software engineering, applied AI, computer vision and real-time systems, including remote teams.
+
+### Start here
+
+| Project | Engineering focus | Public scope |
+| --- | --- | --- |
+| [AVM — Video Analytics MVP](https://github.com/Elineison/portfolio-vms-analytics-demo) | FastAPI, RTSP, WebSocket previews, OpenCV, optional YOLO, per-user configuration, event processing | Independent runnable portfolio MVP; bring an authorized test stream |
+| [Elevator Dwell Analytics](https://github.com/Elineison/elevator-dwell-analytics) | Validated API inputs, per-camera track state, threshold/cooldown logic, health checks | Synthetic detections; no real camera or inference dependency |
+| [VMS Operations Health Dashboard](https://github.com/Elineison/vms-ops-health-dashboard) | Service-health aggregation, failure classification, alert-silence analysis, Prometheus-style metrics | Synthetic operational probes |
+| [Sidewalk Safety Monitoring](https://github.com/Elineison/sidewalk-safety-monitoring) | Stateful event logic, runtime health and synthetic visual evidence | Synthetic detections and SVG snapshot |
+| [Portfolio website](https://elineison.github.io/#projects) | Project case studies, architecture and technical context | Public presentation; see each case study for scope |
+
+[Portfolio](https://elineison.github.io/) · [LinkedIn](https://www.linkedin.com/in/elineison-inacio-de-sousa/) · [AI Lounge](https://ai.lounge.ai/@elineisoninacio)
+
+The public demos are distinct from proprietary production systems. They are intended to demonstrate engineering concepts without exposing customer data, credentials, private infrastructure or company source code.
+
+---
+
+## Português — perfil profissional
+
 **Backend Developer | Python · TypeScript | Software Engineering | Distributed Systems**
 
 Desenvolvo APIs, modelo dados e integro serviços. Gosto de problemas em que uma decisão de software faz diferença para quem usa o sistema: recuperar uma gravação por horário, controlar quem pode acessar um recurso ou entregar um evento mesmo depois de uma falha de conexão.
