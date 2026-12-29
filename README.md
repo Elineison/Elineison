@@ -2,11 +2,13 @@
 
 ## English — engineering portfolio
 
-I am a software developer in Fortaleza, Brazil, focused on backend engineering, applied AI and real-time video systems. My software development experience builds on a long career in electronic security and video surveillance.
+**12+ years in electronic security and video surveillance — now building backend software and applied AI for real-world video workflows.**
+
+I'm a software developer in Fortaleza, Brazil. Having worked directly with security operations, camera systems, field support and their users, I understand the problems that make video products valuable: reliable streams, actionable events, integrations, and operational visibility. Today I turn that knowledge into Python services, computer vision pipelines and resilient system integrations.
 
 **Core strengths:** Python and FastAPI, TypeScript and Node.js, REST APIs, WebSockets and WebRTC, computer vision, event-driven processing, databases and operational reliability.
 
-**Open to opportunities:** Python backend development, software engineering, applied AI, computer vision and real-time systems, including remote teams.
+**Open to opportunities:** Python backend, software engineering, applied AI and computer vision, especially with video intelligence, electronic security, VMS and technology companies solving real-world operational problems. Also open to other industries and remote teams.
 
 ### Start here
 
@@ -18,7 +20,7 @@ I am a software developer in Fortaleza, Brazil, focused on backend engineering, 
 | [Sidewalk Safety Monitoring](https://github.com/Elineison/sidewalk-safety-monitoring) | Stateful event logic, runtime health and synthetic visual evidence | Synthetic detections and SVG snapshot |
 | [Portfolio website](https://elineison.github.io/#projects) | Project case studies, architecture and technical context | Public presentation; see each case study for scope |
 
-[Portfolio](https://elineison.github.io/) · [LinkedIn](https://www.linkedin.com/in/elineison-inacio-de-sousa/) · [AI Lounge](https://ai.lounge.ai/@elineisoninacio)
+[Portfolio (English)](https://elineison.github.io/en/) · [Portfólio (PT-BR)](https://elineison.github.io/) · [LinkedIn](https://www.linkedin.com/in/elineison-inacio-de-sousa/) · [AI Lounge](https://ai.lounge.ai/@elineisoninacio)
 
 The public demos are distinct from proprietary production systems. They are intended to demonstrate engineering concepts without exposing customer data, credentials, private infrastructure or company source code.
 
@@ -26,9 +28,9 @@ The public demos are distinct from proprietary production systems. They are inte
 
 ## Português — perfil profissional
 
-**Backend Developer | Python · TypeScript | Software Engineering | Distributed Systems**
+**Mais de 12 anos em segurança eletrônica e videomonitoramento — hoje desenvolvendo software backend e IA aplicada.**
 
-Desenvolvo APIs, modelo dados e integro serviços. Gosto de problemas em que uma decisão de software faz diferença para quem usa o sistema: recuperar uma gravação por horário, controlar quem pode acessar um recurso ou entregar um evento mesmo depois de uma falha de conexão.
+Minha experiência de campo me ajuda a entender as necessidades de operadores, integradores e usuários de sistemas de vídeo. Desenvolvo APIs, modelo dados e integro serviços para resolver problemas concretos: recuperar gravações, processar eventos confiáveis e manter serviços operacionais. Busco oportunidades em engenharia de software, backend Python e visão computacional, especialmente em empresas de tecnologia de vídeo e segurança, sem restringir minha atuação a esse setor.
 
 [Portfólio](https://elineison.github.io/#projects) · [LinkedIn](https://www.linkedin.com/in/elineison-inacio-de-sousa/)
 
